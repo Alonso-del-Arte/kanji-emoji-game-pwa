@@ -9,9 +9,10 @@ I briefly considered using JSONC or JSONL, but decided that the original JSON
 format is perfectly fine for my purpose here.
 
 This is going to be like those simple matching games, but instead of matching 
-two of the same item, it's going to be kanji and emoji. For example, rather than 
-matching '&#x5C71;' and '&#x5C71;', or '&#x1F3D4;' and '&#x1F3D4;', this game 
-will be matching '&#x5C71;' and '&#x1F3D4;'.
+two of the same item, it's going to be matching a kanji to an emoji. For 
+example, rather than matching '&#x5C71;' and '&#x5C71;', or '&#x1F3D4;' and 
+'&#x1F3D4;', this game will be about matching '&#x5C71;' and '&#x1F3D4;' and 
+similar pairs.
 
 When the player clicks on a kanji tile, there will be a bar at the bottom 
 showing the word in hiragana. Likewise, when the player clicks on an emoji tile, 
