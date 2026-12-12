@@ -15,8 +15,9 @@ example, rather than matching '&#x5C71;' and '&#x5C71;', or '&#x1F3D4;' and
 similar pairs.
 
 When the player clicks on a kanji tile, there will be a bar at the bottom 
-showing the word in hiragana. Likewise, when the player clicks on an emoji tile, 
-there will be a bar at the bottom showing the word in English.
+showing the word in hiragana (or in some cases, katakana, especially for 
+animals). Likewise, when the player clicks on an emoji tile, there will be a bar 
+at the bottom showing the word in English.
 
 For the Android version, I was using Kotlin Multiplatform, which I'm aware can 
 also do iOS. But I might continue working on the iOS version separately in 
